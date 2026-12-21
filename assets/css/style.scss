@@ -1,0 +1,17 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+iframe {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  margin: 1em 0;
+}
+
+img {
+  max-height: 400px;
+}
