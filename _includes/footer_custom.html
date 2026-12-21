@@ -1,0 +1,13 @@
+{%- assign pages = site.html_pages | where_exp: "p", "p.nav_order" | sort: "nav_order" -%}
+{%- for p in pages -%}{%- if p.url == page.url -%}{%- assign i = forloop.index0 -%}{%- endif -%}{%- endfor -%}
+{%- if i -%}
+{%- assign prev_i = i | minus: 1 -%}
+{%- assign next_i = i | plus: 1 -%}
+{%- assign prev = pages[prev_i] -%}
+{%- assign next = pages[next_i] -%}
+<nav class="page-nav">
+  <span>{%- if i > 0 -%}<a class="btn" href="{{ prev.url | relative_url }}">← {{ prev.title }}</a>{%- endif -%}</span>
+  <span>{%- if next -%}<a class="btn btn-primary" href="{{ next.url | relative_url }}">{{ next.title }} →</a>{%- endif -%}</span>
+</nav>
+{%- endif -%}
+<p class="text-small text-grey-dk-000">Переклад @minty_unicorn.</p>

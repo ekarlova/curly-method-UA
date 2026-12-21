@@ -1,4 +1,29 @@
 title: Кучерявий метод
 description: Українськомовний посібник з догляду за кучерявим волоссям
 lang: uk
-theme: jekyll-theme-primer
+
+remote_theme: just-the-docs/just-the-docs@v0.12.0
+plugins:
+  - jekyll-remote-theme
+
+search_enabled: true
+search:
+  heading_level: 2
+  button: true
+
+aux_links:
+  "GitHub": https://github.com/ekarlova/curly-method-UA
+aux_links_new_tab: true
+
+back_to_top: true
+back_to_top_text: "Нагору"
+
+
+exclude:
+  - README.md
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
