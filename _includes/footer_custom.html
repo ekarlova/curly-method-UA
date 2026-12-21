@@ -6,8 +6,8 @@
 {%- assign prev = pages[prev_i] -%}
 {%- assign next = pages[next_i] -%}
 <nav class="page-nav">
-  <span>{%- if i > 0 -%}<a class="btn" href="{{ prev.url | relative_url }}">← {{ prev.title }}</a>{%- endif -%}</span>
-  <span>{%- if next -%}<a class="btn btn-primary" href="{{ next.url | relative_url }}">{{ next.title }} →</a>{%- endif -%}</span>
+  {%- if i > 0 -%}<a href="{{ prev.url | relative_url }}"><small>← Попередній розділ</small>{{ prev.title }}</a>{%- endif -%}
+  {%- if next -%}<a class="next" href="{{ next.url | relative_url }}"><small>Наступний розділ →</small>{{ next.title }}</a>{%- endif -%}
 </nav>
 {%- endif -%}
 <p class="text-small text-grey-dk-000">Переклад @minty_unicorn.</p>

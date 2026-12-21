@@ -1,6 +1,7 @@
 title: Кучерявий метод
 description: Українськомовний посібник з догляду за кучерявим волоссям
 lang: uk
+color_scheme: curly
 
 remote_theme: just-the-docs/just-the-docs@v0.12.0
 plugins:
@@ -27,3 +28,11 @@ defaults:
       path: ""
     values:
       layout: default
+
+callouts:
+  warning:
+    title: Техніка безпеки
+    color: red
+  note:
+    title: Ремарка
+    color: yellow

@@ -4,13 +4,33 @@ nav_order: 1
 permalink: /
 ---
 
+<div class="hero" markdown="1">
 # Кучерявий метод
 {: .no_toc }
 
-дякую за переклад @minty_unicorn
-{: .fs-3 .text-grey-dk-000 }
+Посібник з догляду за кучерявим і хвилястим волоссям - простими словами і без фанатизму.
+{: .lead }
 
-<details open markdown="block">
+[Що таке кучерявий метод](#що-таке-кучерявий-метод){: .btn .btn-primary } [Базова рутина для новачка](#базова-рутина-для-новачка){: .btn }
+
+<small>дякую за переклад @minty_unicorn</small>
+</div>
+
+<div class="cards">
+  <a class="card" href="myttia.html"><span class="icon">🚿</span><strong>Миття</strong><span>Чим і як мити, як часто, масажери, метод «тазіка»</span></a>
+  <a class="card" href="masky.html"><span class="icon">🫙</span><strong>Маски</strong><span>Як отримати максимум від маски, шапки з підігрівом</span></a>
+  <a class="card" href="rozchisuvannia.html"><span class="icon">✨</span><strong>Розчісування і рефреш</strong><span>Розчіски, Denman, як освіжити кучері без миття</span></a>
+  <a class="card" href="ukladka.html"><span class="icon">🌀</span><strong>Укладка</strong><span>Стайлінг, техніки нанесення, льняний гель</span></a>
+  <a class="card" href="sushinnia.html"><span class="icon">💨</span><strong>Сушіння та об’єм</strong><span>Чим витирати, фен, дифузор, друшляк</span></a>
+  <a class="card" href="nich.html"><span class="icon">🌙</span><strong>Догляд уночі</strong><span>Ананас, medusa clipping, шовкова наволочка</span></a>
+  <a class="card" href="shkira.html"><span class="icon">🌱</span><strong>Шкіра голови та ріст</strong><span>Брудна чи свербляча голова, випадіння, ріст</span></a>
+  <a class="card" href="stryzhka.html"><span class="icon">✂️</span><strong>Стрижка і фарбування</strong><span>Де знайти майстра, стрижка вдома, освітлення</span></a>
+  <a class="card" href="poristist.html"><span class="icon">🌦️</span><strong>Пористість, протеїни і погода</strong><span>Чого хоче ваше волосся і чому в дощ усе пушиться</span></a>
+  <a class="card" href="sklady.html"><span class="icon">🔬</span><strong>Склади та міфи</strong><span>Силікони, спирти, парабени, мінеральна олія</span></a>
+  <a class="card" href="slovnychok.html"><span class="icon">📖</span><strong>Словничок</strong><span>Ковоші, лівіни, рефреші та інші дивні слова</span></a>
+</div>
+
+<details markdown="block">
 <summary>Зміст сторінки</summary>
 {: .text-delta }
 - TOC
@@ -70,18 +90,4 @@ permalink: /
 
 Дивіться табличку. В цілому, ІМХО, засоби потрібно підбирати виходячи з [пористості](poristist.html) та ступеню зволоження/пошкодженості волосся і потреб шкіри голови, а не з типу завитку. Тому що з досвіду чату різним типам з однаковими потребами можуть підходити одні й ті ж банки. Ну і навпаки.
 
-![Типи завитків](images/curl-types.png)
-
-## Розділи
-
-- [Миття](myttia.html) — чим і як мити, як часто, масажери для голови, метод «тазіка»
-- [Маски](masky.html) — як отримати максимум від маски, шапки з підігрівом
-- [Розчісування і рефреш](rozchisuvannia.html) — розчіски, Denman, як освіжити кучері без миття
-- [Укладка](ukladka.html) — види стайлінгу, техніки нанесення, льняний гель, як закрутити кучері
-- [Сушіння та об’єм](sushinnia.html) — фен, дифузор, друшляк, прикореневий об’єм
-- [Догляд уночі](nich.html) — ананас, medusa clipping, шовкова наволочка
-- [Шкіра голови та ріст](shkira.html) — брудна чи свербляча голова, випадіння, ріст волосся
-- [Стрижка і фарбування](stryzhka.html) — де знайти майстра, як підстригтися самостійно, фарбування і освітлення
-- [Пористість, протеїни і погода](poristist.html) — як зрозуміти, чого хоче ваше волосся, і чому в дощ усе пушиться
-- [Склади та міфи](sklady.html) — силікони, спирти, парабени, мінеральна олія
-- [Словничок](slovnychok.html) — що означають усі ці ковоші, лівіни і рефреші
+![Типи завитків](images/curl-types.png){: .wide }
